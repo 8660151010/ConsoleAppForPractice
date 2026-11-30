@@ -5,17 +5,30 @@ using ConsoleAppForPractice.models;
 
 
 //1).   Extension Method
-//ExtensionMethods.Square(5); //TBD
-//Console.WriteLine($"Square of 5 is: {5.Square()}");
+//Task.Run(() =>
+//{
+//    //ExtensionMethods.Square(5); //TBD
+//    //Console.WriteLine($"Square of 5 is: {5.Square()}");
+//    //Or
+//    //int number = 5;
+//    //int square = number.Square();
+//    //Console.WriteLine($"Square of {number} is: {square}");
+//}).Wait();
+
+Console.WriteLine(ExtensionMethods.ToUpperCase("hello world")); //TBD
+
 //------------------------------------------------------------------------------------
 
 //2).   Singleton
-//Singleton singleton1 = Singleton.singleton;
-//Singleton singleton2 = Singleton.singleton;
-//if (singleton1 == singleton2)
-//    Console.WriteLine("Both instances are the same.");
-//else
-//    Console.WriteLine("Instances are different.");
+//Task.Run(() =>
+//{
+//    Singleton singleton1 = Singleton.singleton;
+//    Singleton singleton2 = Singleton.singleton;
+//    if (singleton1 == singleton2)
+//        Console.WriteLine("Both instances are the same.");
+//    else
+//        Console.WriteLine("Instances are different.");
+//}).Wait();
 //--------------------------------------------------------------------------------------
 
 //3).   Write a program to count the number of occurrences of each character in a string using C# using LINQ
@@ -75,6 +88,12 @@ using ConsoleAppForPractice.models;
 //        $"Department: {s.Department}, Average Salary: {s.AverageSalary:F2}"
 //    ));
 
+//Context.GetEmployeesA().GroupBy(a => a.Department).Select(g => new
+//{
+//    department = g.Key,
+//    count = g.Count()
+//}).Where(w => w.count > 3).ToList().ForEach(s => Console.WriteLine($"Department: {s.department}, Count: {s.count}"));
+
 //10).   Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target. Each input would have exactly one solution, and you may not use the same element twice. You can return the answer in any order
 
 //Example 1:
@@ -98,5 +117,8 @@ using ConsoleAppForPractice.models;
 //numbers.GroupBy(x => x).Where(w => w.Count() > 1).Select(s => new { Number = s.Key, Count = s.Count() }).ToList().ForEach(f => Console.WriteLine($"Number :- {f.Number} and Count :- {f.Count}"));
 
 //12).   Matrix Diagonal Sum
-Matrix matrix = new();
-matrix.Display();
+//Matrix matrix = new();
+//matrix.Display();
+
+
+

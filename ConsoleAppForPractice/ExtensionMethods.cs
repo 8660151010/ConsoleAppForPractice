@@ -6,5 +6,10 @@
         {
             return number * number;
         }
+
+        public static string ToUpperCase(this string input)
+        {
+            return input.ToUpper();
+        }
     }
 }
