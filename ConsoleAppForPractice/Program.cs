@@ -15,7 +15,7 @@ using ConsoleAppForPractice.models;
 //    //Console.WriteLine($"Square of {number} is: {square}");
 //}).Wait();
 
-Console.WriteLine(ExtensionMethods.ToUpperCase("hello world")); //TBD
+//Console.WriteLine(ExtensionMethods.ToUpperCase("hello world")); //TBD
 
 //------------------------------------------------------------------------------------
 
@@ -120,5 +120,8 @@ Console.WriteLine(ExtensionMethods.ToUpperCase("hello world")); //TBD
 //Matrix matrix = new();
 //matrix.Display();
 
+
+SearchStringFromString searchStringFromString = new();
+searchStringFromString.Find();
 
 
