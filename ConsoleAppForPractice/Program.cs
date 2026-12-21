@@ -121,7 +121,9 @@ using ConsoleAppForPractice.models;
 //matrix.Display();
 
 
-SearchStringFromString searchStringFromString = new();
-searchStringFromString.Find();
+//SearchStringFromString searchStringFromString = new();
+//searchStringFromString.Find();
 
+
+NumberMatchingFromTwoArray.Display();
 
